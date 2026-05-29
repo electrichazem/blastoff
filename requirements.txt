@@ -1,0 +1,9 @@
+PyYAML
+adafruit-circuitpython-pcf8574
+adafruit-circuitpython-ads1x15
+adafruit-circuitpython-pca9685
+adafruit-circuitpython-motor
+adafruit-circuitpython-dht
+RPi.GPIO
+pyserial
+smbus2
