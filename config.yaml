@@ -71,7 +71,7 @@ controllers:
     settle_time_seconds: 60
 
 relays:
-  expander_address: 0x20
+  expander_address: 0x27
   expander:
     heater: 0
     humidity_fan: 1
